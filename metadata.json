@@ -1,0 +1,6 @@
+{
+  "name": "FinSight Contábil AI",
+  "description": "Plataforma executiva de análise fundamentalista de demonstrações contábeis brasileiras (CPC 00/26, Assaf Neto, Liquidez, Estrutura de Capital, Rentabilidade e Simulador de Sensibilidade).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
